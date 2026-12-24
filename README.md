@@ -19,6 +19,24 @@ Built and tested on a real portfolio audit: **98/100 (52/53 checks)** after fixe
 
 Master pack: [free-seo-audit-pack](skills/free-seo-audit-pack/SKILL.md) with the audit script (Python standard library, no network, no API key).
 
+## Quickstart (2 minutes)
+
+```bash
+git clone https://github.com/respawnsaad/free-seo-skills.git
+cd free-seo-skills
+python3 skills/free-seo-audit-pack/scripts/seo_audit.py /path/to/your-site --out audit.md
+```
+
+Open `audit.md` — every check is PASS or FIX, in priority order. Copy any `skills/<name>/` folder into your agent's skills directory to use it with Claude, Cursor, or any AI agent that reads SKILL.md files.
+
+## Who this is for
+
+- Portfolio and small-business sites that need an honest SEO check without a paid tool
+- AI-agent users who want SEO skills without a paid Claude Code subscription
+- Anyone who wants the checklist, the script, and the caveats in one place
+
+If this saves you a paid subscription, a ⭐ helps other people find it.
+
 ## Honest notes
 
 - Original work, adapted from public SEO checklists and Google's own guidance. No third-party code was copied or installed.
